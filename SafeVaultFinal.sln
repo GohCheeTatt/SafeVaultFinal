@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SafeVaultFinal", "SafeVaultFinal\SafeVaultFinal.csproj", "{DCE9B696-91F1-47E1-8914-388114E6F845}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SafeVaultTest", "SafeVaultTest\SafeVaultTest.csproj", "{5F6DC352-9EDA-4A14-8E4F-43CDEBC9CE6A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCE9B696-91F1-47E1-8914-388114E6F845}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCE9B696-91F1-47E1-8914-388114E6F845}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCE9B696-91F1-47E1-8914-388114E6F845}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCE9B696-91F1-47E1-8914-388114E6F845}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F6DC352-9EDA-4A14-8E4F-43CDEBC9CE6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F6DC352-9EDA-4A14-8E4F-43CDEBC9CE6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F6DC352-9EDA-4A14-8E4F-43CDEBC9CE6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F6DC352-9EDA-4A14-8E4F-43CDEBC9CE6A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B42C1FE7-0E48-4474-A89F-EA7552F31BBA}
+	EndGlobalSection
+EndGlobal
